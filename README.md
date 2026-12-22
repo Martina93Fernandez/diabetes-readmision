@@ -51,6 +51,10 @@ Modelo en estrella con una tabla de hechos de internaciones (`fact_internaciones
 
 Seis páginas: Contexto, Pacientes, Internación, Tratamiento, Riesgo y Conclusiones. Incluye filtros desplegables de tipo de admisión y diagnóstico principal sincronizados entre páginas, filtrado cruzado entre gráficos y botones de navegación.
 
+## Video explicativo
+
+[Ver el video de 5 minutos](https://1drv.ms/v/c/addfc0839c053abf/IQArkpXMiZ8FT7GuRa3YAyACAflkB8NVtw-RnmkA7t2xS2E?e=BQ5MAu)
+
 ## Limitaciones
 
 - Datos de 1999 a 2008; las prácticas actuales pueden diferir.
