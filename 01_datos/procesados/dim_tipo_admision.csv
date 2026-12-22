@@ -1,9 +1,9 @@
 ﻿id,descripcion
-1,Emergency
-2,Urgent
-3,Elective
-4,Newborn
-5,Not Available
+1,Emergencia
+2,Urgente
+3,Programada
+4,Recién nacido
+5,No disponible
 6,Sin dato
-7,Trauma Center
-8,Not Mapped
+7,Centro de trauma
+8,Sin mapear
