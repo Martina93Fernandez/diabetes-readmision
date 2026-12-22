@@ -29,6 +29,7 @@ Son asociaciones observadas en los datos, no relaciones de causa y efecto.
 - Los pacientes con cambios de dosis de insulina muestran más readmisión (14,2 % y 13,3 %) que los de dosis estable (11,4 %).
 
 El detalle completo está en [`04_documentacion/02_storytelling.md`](04_documentacion/02_storytelling.md).
+Documentación completa: [04_documentacion/03_documentacion_final.md](04_documentacion/03_documentacion_final.md)
 
 ## Estructura del proyecto
 
